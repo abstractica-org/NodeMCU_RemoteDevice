@@ -316,7 +316,7 @@ uint16_t RemoteDevice::sendPacketToServer( uint16_t command,
                                               bool blocking,
                                               bool forceSend)
 {
-  return _sendPacketToServer(command, arg1, arg2, arg3, arg4, 0, 0, true, false);
+  return _sendPacketToServer(command, arg1, arg2, arg3, arg4, 0, 0, blocking, forceSend);
 }
 
 uint16_t RemoteDevice::sendPacketToServer( uint16_t command,
