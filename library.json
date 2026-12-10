@@ -15,7 +15,7 @@
       "email": "tgrundtvig@gmail.com"
     }
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies":
   {
 	  "external-repo": "https://github.com/abstractica-org/NodeMCU_BasicUDP.git"
