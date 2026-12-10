@@ -1,0 +1,8 @@
+NodeMCU_RemoteDevice
+Copyright 2022-2026 Tog Grundtvig
+
+Not included in this repository; supplied by PlatformIO when firmware using
+this code is built, and linked into the firmware image:
+
+- ESP8266 Arduino core (framework = arduino), LGPL-2.1, https://github.com/esp8266/Arduino
+- abstractica-org's own NodeMCU libraries (NodeMCU_BasicUDP), Apache-2.0
